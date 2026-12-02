@@ -1,0 +1,71 @@
+(footprint "SW_CK_JS102011CQN_Staggered"
+  (version 20241229)
+  (generator "kicad-mcp")
+  (generator_version "9.0")
+  (layer "F.Cu")
+  (descr "C&K JS102011CQN SPDT slide, staggered pins per brief section 7, 2.5x3.2 mm pitch. Body 8.5x3.5 mm. Verify against C&K drawing")
+
+  (property "Reference" "REF**" (at 0 -1.8 0)
+    (layer "F.SilkS")
+    (uuid "2a97aaa0-6a9c-40ae-a42b-3aad9bc3cf04")
+    (effects (font (size 1 1) (thickness 0.15)))
+  )
+  (property "Value" "SW_CK_JS102011CQN_Staggered" (at 0 5 0)
+    (layer "F.Fab")
+    (uuid "56a3b338-0060-4fad-a779-4c8cabe83211")
+    (effects (font (size 1 1) (thickness 0.15)))
+  )
+  (property "Datasheet" "" (at 0 0 0)
+    (layer "F.Fab")
+    (uuid "98653ff8-a5c5-4a4e-9555-fa24017f0b43")
+    (effects (font (size 1 1) (thickness 0.15)))
+  )
+
+  (fp_rect
+			(start -4.5 -0.95)
+			(end 4.5 4.0)
+			(stroke
+				(width 0.05)
+				(type default)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "4fff9edc-8a49-4699-be5c-6f18a586dbd0")
+		)
+
+  
+
+  (fp_rect
+    (start -4.25 -0.15)
+    (end 4.25 3.35)
+    (stroke (width 0.1) (type default))
+    (fill none)
+    (layer "F.Fab")
+    (uuid "7f13e1b1-a032-401e-95f3-0d0b4b864357")
+  )
+
+  (pad "1" thru_hole rect
+    (at -2.5 0)
+    (size 1.4 1.4)
+    (drill 0.8)
+    (layers "*.Cu" "*.Mask")
+    (uuid "5ee3fa1c-e915-4e6c-822d-d646360db2f0")
+  )
+
+  (pad "2" thru_hole circle
+    (at 0 3.2)
+    (size 1.4 1.4)
+    (drill 0.8)
+    (layers "*.Cu" "*.Mask")
+    (uuid "9ef0ce5d-eb5e-4ecc-9b39-c04770886e87")
+  )
+
+  (pad "3" thru_hole circle
+    (at 2.5 0)
+    (size 1.4 1.4)
+    (drill 0.8)
+    (layers "*.Cu" "*.Mask")
+    (uuid "2d461f06-cc2a-4638-b802-e99bc7b023c5")
+  )
+
+)

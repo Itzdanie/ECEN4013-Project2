@@ -1,0 +1,67 @@
+(footprint "C_Radial_P2.54mm_L5.08_W3.18"
+  (version 20241229)
+  (generator "kicad-mcp")
+  (generator_version "9.0")
+  (layer "F.Cu")
+  (descr "KEMET C320 radial MLCC, 2.54 mm lead spacing, 5.08x3.18 mm body")
+
+  (property "Reference" "REF**" (at 1.27 -2.8 0)
+    (layer "F.SilkS")
+    (uuid "85b8259f-66ca-4ef8-b9a9-892ef7d038fd")
+    (effects (font (size 1 1) (thickness 0.15)))
+  )
+  (property "Value" "C_Radial_P2.54mm_L5.08_W3.18" (at 1.27 2.8 0)
+    (layer "F.Fab")
+    (uuid "a00c0d93-36af-4dcd-9964-921cd0802d14")
+    (effects (font (size 1 1) (thickness 0.15)))
+  )
+  (property "Datasheet" "" (at 0 0 0)
+    (layer "F.Fab")
+    (uuid "8e10a80b-ec79-46cd-93d0-cdbf08e7bf9d")
+    (effects (font (size 1 1) (thickness 0.15)))
+  )
+
+  (fp_rect
+    (start -1.52 -1.84)
+    (end 4.06 1.84)
+    (stroke (width 0.05) (type default))
+    (fill none)
+    (layer "F.CrtYd")
+    (uuid "5e417e45-c5cd-4d2c-bda3-04f0078c1bce")
+  )
+
+  (fp_rect
+    (start -1.37 -1.69)
+    (end 3.91 1.69)
+    (stroke (width 0.12) (type default))
+    (fill none)
+    (layer "F.SilkS")
+    (uuid "ab7c176f-7b47-4d7d-b164-59ea1c619c7c")
+  )
+
+  (fp_rect
+    (start -1.27 -1.59)
+    (end 3.81 1.59)
+    (stroke (width 0.1) (type default))
+    (fill none)
+    (layer "F.Fab")
+    (uuid "7aec69a2-c8bf-41cc-91f2-7c7964a2de25")
+  )
+
+  (pad "1" thru_hole rect
+    (at 0 0)
+    (size 1.5 1.5)
+    (drill 0.8)
+    (layers "*.Cu" "*.Mask")
+    (uuid "829e0882-4f2e-4d0b-a54b-3143d2a89a74")
+  )
+
+  (pad "2" thru_hole circle
+    (at 2.54 0)
+    (size 1.5 1.5)
+    (drill 0.8)
+    (layers "*.Cu" "*.Mask")
+    (uuid "52ac16f0-3e56-45e6-bb30-7b1df88a4b8d")
+  )
+
+)

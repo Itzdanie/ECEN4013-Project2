@@ -1,0 +1,146 @@
+(footprint "Module_LSM6DSOX_LIS3MDL"
+  (version 20241229)
+  (generator "kicad-mcp")
+  (generator_version "9.0")
+  (layer "F.Cu")
+  (descr "Adafruit 9-DoF #4517, 25.4x17.78 mm, pads from Adafruit board file. Row A 1-6, Row B 7-11, 12.7 mm apart, rows start at same X")
+
+  (property "Reference" "REF**" (at 0 -2 0)
+    (layer "F.SilkS")
+    (uuid "22c151c7-a9f3-4c12-82b9-9a016c1937b3")
+    (effects (font (size 1 1) (thickness 0.15)))
+  )
+  (property "Value" "Module_LSM6DSOX_LIS3MDL" (at 0 2 0)
+    (layer "F.Fab")
+    (uuid "c3946832-26ad-4d4d-bbc0-379758a15226")
+    (effects (font (size 1 1) (thickness 0.15)))
+  )
+  (property "Datasheet" "" (at 0 0 0)
+    (layer "F.Fab")
+    (uuid "70bf1b8c-7479-46bc-b8bb-981d6739e98d")
+    (effects (font (size 1 1) (thickness 0.15)))
+  )
+
+  (fp_rect
+			(start -7.6 5.1)
+			(end 7.6 7.6)
+			(stroke
+				(width 0.05)
+				(type default)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "75eb6bd8-5a9d-4d8a-89ca-e333b701eb31")
+		)
+		(fp_rect
+			(start -7.6 -7.6)
+			(end 5.1 -5.1)
+			(stroke
+				(width 0.05)
+				(type default)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "4925a499-d23e-48af-b8d4-14ee96cebb4c")
+		)
+
+  
+
+  (fp_rect
+    (start -12.7 -8.89)
+    (end 12.7 8.89)
+    (stroke (width 0.1) (type default))
+    (fill none)
+    (layer "F.Fab")
+    (uuid "7338fece-170d-4c96-8b99-ce0368e84d09")
+  )
+
+  (pad "1" thru_hole rect
+    (at -6.35 6.35)
+    (size 1.7 1.7)
+    (drill 1)
+    (layers "*.Cu" "*.Mask")
+    (uuid "9bd36d70-ea9f-4cab-80a3-d59cfdc4bd2b")
+  )
+
+  (pad "2" thru_hole circle
+    (at -3.81 6.35)
+    (size 1.7 1.7)
+    (drill 1)
+    (layers "*.Cu" "*.Mask")
+    (uuid "d22113fd-4269-43f1-8103-f4fbf048cf90")
+  )
+
+  (pad "3" thru_hole circle
+    (at -1.27 6.35)
+    (size 1.7 1.7)
+    (drill 1)
+    (layers "*.Cu" "*.Mask")
+    (uuid "d3399cb5-a2f8-46c4-a0f7-b088fd148920")
+  )
+
+  (pad "4" thru_hole circle
+    (at 1.27 6.35)
+    (size 1.7 1.7)
+    (drill 1)
+    (layers "*.Cu" "*.Mask")
+    (uuid "0bb869ca-53a2-4624-a5b3-b787d4ef7650")
+  )
+
+  (pad "5" thru_hole circle
+    (at 3.81 6.35)
+    (size 1.7 1.7)
+    (drill 1)
+    (layers "*.Cu" "*.Mask")
+    (uuid "8fcaa87a-d1ff-4871-9252-e19f4a483467")
+  )
+
+  (pad "6" thru_hole circle
+    (at 6.35 6.35)
+    (size 1.7 1.7)
+    (drill 1)
+    (layers "*.Cu" "*.Mask")
+    (uuid "c88a7934-3cfa-4339-b950-d731b86862af")
+  )
+
+  (pad "7" thru_hole circle
+    (at -6.35 -6.35)
+    (size 1.7 1.7)
+    (drill 1)
+    (layers "*.Cu" "*.Mask")
+    (uuid "442e22c8-8b3b-4042-9920-b63e0910459d")
+  )
+
+  (pad "8" thru_hole circle
+    (at -3.81 -6.35)
+    (size 1.7 1.7)
+    (drill 1)
+    (layers "*.Cu" "*.Mask")
+    (uuid "f732f861-0f21-4b59-8441-c6353aef4328")
+  )
+
+  (pad "9" thru_hole circle
+    (at -1.27 -6.35)
+    (size 1.7 1.7)
+    (drill 1)
+    (layers "*.Cu" "*.Mask")
+    (uuid "91fd8c2a-7329-44ae-824c-edd9a0a90ec6")
+  )
+
+  (pad "10" thru_hole circle
+    (at 1.27 -6.35)
+    (size 1.7 1.7)
+    (drill 1)
+    (layers "*.Cu" "*.Mask")
+    (uuid "f7daedf4-85ff-4c35-8d99-2345a580f89a")
+  )
+
+  (pad "11" thru_hole circle
+    (at 3.81 -6.35)
+    (size 1.7 1.7)
+    (drill 1)
+    (layers "*.Cu" "*.Mask")
+    (uuid "d7d4e3fd-658a-4fc5-9e94-b43f0c45d239")
+  )
+
+)
