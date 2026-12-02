@@ -1,0 +1,67 @@
+(footprint "C_Radial_P5.08mm_L7.62_W3.81"
+  (version 20241229)
+  (generator "kicad-mcp")
+  (generator_version "9.0")
+  (layer "F.Cu")
+  (descr "KEMET C322 radial MLCC, 5.08 mm lead spacing. Spacing inferred from C322 family, confirm for C322C106K3R5TA")
+
+  (property "Reference" "REF**" (at 2.54 -3.1 0)
+    (layer "F.SilkS")
+    (uuid "dda82dc6-0742-4552-be0e-3d977e784863")
+    (effects (font (size 1 1) (thickness 0.15)))
+  )
+  (property "Value" "C_Radial_P5.08mm_L7.62_W3.81" (at 2.54 3.1 0)
+    (layer "F.Fab")
+    (uuid "74891974-30fe-4d12-ac83-19ee2032a75d")
+    (effects (font (size 1 1) (thickness 0.15)))
+  )
+  (property "Datasheet" "" (at 0 0 0)
+    (layer "F.Fab")
+    (uuid "f2bde418-5e45-4f07-99ba-406f7262172d")
+    (effects (font (size 1 1) (thickness 0.15)))
+  )
+
+  (fp_rect
+    (start -1.52 -2.16)
+    (end 6.6 2.16)
+    (stroke (width 0.05) (type default))
+    (fill none)
+    (layer "F.CrtYd")
+    (uuid "d2f525a7-cfd9-4bf2-943c-90d3d99f6708")
+  )
+
+  (fp_rect
+    (start -1.37 -2.01)
+    (end 6.45 2.01)
+    (stroke (width 0.12) (type default))
+    (fill none)
+    (layer "F.SilkS")
+    (uuid "d3ae5836-8a95-4d14-aa85-aebc6a1494e4")
+  )
+
+  (fp_rect
+    (start -1.27 -1.91)
+    (end 6.35 1.91)
+    (stroke (width 0.1) (type default))
+    (fill none)
+    (layer "F.Fab")
+    (uuid "397076ae-9563-49b5-b4e8-1f94fda4c544")
+  )
+
+  (pad "1" thru_hole rect
+    (at 0 0)
+    (size 1.5 1.5)
+    (drill 0.8)
+    (layers "*.Cu" "*.Mask")
+    (uuid "3b24952d-379c-4e3c-bf56-1e1da65eea09")
+  )
+
+  (pad "2" thru_hole circle
+    (at 5.08 0)
+    (size 1.5 1.5)
+    (drill 0.8)
+    (layers "*.Cu" "*.Mask")
+    (uuid "cfcdc929-5da5-4f04-a5c0-4072fd9d9a0e")
+  )
+
+)

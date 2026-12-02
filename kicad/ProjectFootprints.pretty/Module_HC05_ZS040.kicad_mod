@@ -1,0 +1,93 @@
+(footprint "Module_HC05_ZS040"
+  (version 20241229)
+  (generator "kicad-mcp")
+  (generator_version "9.0")
+  (layer "F.Cu")
+  (descr "HC-05 on ZS-040 carrier, single 6-pin row 2.54 mm, ~37x15.5 mm body, antenna at +X end. Pin order, body offsets and mounting flip must be verified on the actual board")
+
+  (property "Reference" "REF**" (at 6 3 0)
+    (layer "F.SilkS")
+    (uuid "12eccb90-b1d9-4921-b1c5-dfefdfcf81e9")
+    (effects (font (size 1 1) (thickness 0.15)))
+  )
+  (property "Value" "Module_HC05_ZS040" (at 12 7 0)
+    (layer "F.Fab")
+    (uuid "8a7fa851-bfd3-41c6-beea-8c6fd77c6ed1")
+    (effects (font (size 1 1) (thickness 0.15)))
+  )
+  (property "Datasheet" "" (at 0 0 0)
+    (layer "F.Fab")
+    (uuid "e5d2842f-1f4c-4176-b6a6-56be6373b189")
+    (effects (font (size 1 1) (thickness 0.15)))
+  )
+
+  (fp_rect
+			(start -1.25 -1.25)
+			(end 1.25 13.95)
+			(stroke
+				(width 0.05)
+				(type default)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "a4ec5341-f518-4a24-babb-125c990defc7")
+		)
+
+  (fp_rect
+    (start -1.5 -1.4)
+    (end 35.5 14.1)
+    (stroke (width 0.1) (type default))
+    (fill none)
+    (layer "F.Fab")
+    (uuid "782d2d89-859d-4a37-86a0-8d0167da0ea2")
+  )
+
+  (pad "1" thru_hole rect
+    (at 0 0)
+    (size 1.7 1.7)
+    (drill 1)
+    (layers "*.Cu" "*.Mask")
+    (uuid "2d15f950-4a03-4abc-ad90-0e1c9a59b4a9")
+  )
+
+  (pad "2" thru_hole circle
+    (at 0 2.54)
+    (size 1.7 1.7)
+    (drill 1)
+    (layers "*.Cu" "*.Mask")
+    (uuid "6b54f58d-ebbe-4acd-ab38-726b0e227a8c")
+  )
+
+  (pad "3" thru_hole circle
+    (at 0 5.08)
+    (size 1.7 1.7)
+    (drill 1)
+    (layers "*.Cu" "*.Mask")
+    (uuid "0fc23f19-c27c-4833-b559-8013b5da1998")
+  )
+
+  (pad "4" thru_hole circle
+    (at 0 7.62)
+    (size 1.7 1.7)
+    (drill 1)
+    (layers "*.Cu" "*.Mask")
+    (uuid "ab73b133-98be-4356-ad10-79114935794a")
+  )
+
+  (pad "5" thru_hole circle
+    (at 0 10.16)
+    (size 1.7 1.7)
+    (drill 1)
+    (layers "*.Cu" "*.Mask")
+    (uuid "162def4b-561e-4005-93d1-40dc04853113")
+  )
+
+  (pad "6" thru_hole circle
+    (at 0 12.7)
+    (size 1.7 1.7)
+    (drill 1)
+    (layers "*.Cu" "*.Mask")
+    (uuid "54c22929-9b90-4b51-b756-a6fb213f611f")
+  )
+
+)

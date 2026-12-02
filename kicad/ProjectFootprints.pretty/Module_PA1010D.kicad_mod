@@ -1,0 +1,154 @@
+(footprint "Module_PA1010D"
+  (version 20241229)
+  (generator "kicad-mcp")
+  (generator_version "9.0")
+  (layer "F.Cu")
+  (descr "Adafruit Mini GPS PA1010D #4415, 25.4x25.4 mm, pads from Adafruit board file. Row A 1-6, Row B 7-12, 20.32 mm apart")
+
+  (property "Reference" "REF**" (at 0 -5 0)
+    (layer "F.SilkS")
+    (uuid "80f71178-b0b2-4121-9929-4ea2bac147d8")
+    (effects (font (size 1 1) (thickness 0.15)))
+  )
+  (property "Value" "Module_PA1010D" (at 0 0 0)
+    (layer "F.Fab")
+    (uuid "5106c4f4-5ed3-428c-9599-deb0542f869d")
+    (effects (font (size 1 1) (thickness 0.15)))
+  )
+  (property "Datasheet" "" (at 0 0 0)
+    (layer "F.Fab")
+    (uuid "92169a4f-b58b-4569-9aa1-0b6315c28b1a")
+    (effects (font (size 1 1) (thickness 0.15)))
+  )
+
+  (fp_rect
+			(start -7.2 8.9)
+			(end 7.6 11.4)
+			(stroke
+				(width 0.05)
+				(type default)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "81ac00b7-a661-47e3-b6ee-2841fe498fbc")
+		)
+		(fp_rect
+			(start -7.2 -11.4)
+			(end 7.6 -8.9)
+			(stroke
+				(width 0.05)
+				(type default)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "1c70f6ce-95b4-4634-b073-29ef830bfa79")
+		)
+
+  
+
+  (fp_rect
+    (start -12.7 -12.7)
+    (end 12.7 12.7)
+    (stroke (width 0.1) (type default))
+    (fill none)
+    (layer "F.Fab")
+    (uuid "0d96880c-60a5-48c3-b6fb-d191116f8424")
+  )
+
+  (pad "1" thru_hole rect
+    (at -6.35 10.16)
+    (size 1.7 1.7)
+    (drill 1)
+    (layers "*.Cu" "*.Mask")
+    (uuid "bc80100f-7441-4c77-adf8-d7f141b8cd1c")
+  )
+
+  (pad "2" thru_hole circle
+    (at -3.81 10.16)
+    (size 1.7 1.7)
+    (drill 1)
+    (layers "*.Cu" "*.Mask")
+    (uuid "b2f10efb-dbc5-41b7-96f2-dfd57148dff2")
+  )
+
+  (pad "3" thru_hole circle
+    (at -1.27 10.16)
+    (size 1.7 1.7)
+    (drill 1)
+    (layers "*.Cu" "*.Mask")
+    (uuid "cd42415d-0fb0-4fc6-a1e9-b441afe3e062")
+  )
+
+  (pad "4" thru_hole circle
+    (at 1.27 10.16)
+    (size 1.7 1.7)
+    (drill 1)
+    (layers "*.Cu" "*.Mask")
+    (uuid "569c2c82-3151-48ff-a3fa-65a670268a20")
+  )
+
+  (pad "5" thru_hole circle
+    (at 3.81 10.16)
+    (size 1.7 1.7)
+    (drill 1)
+    (layers "*.Cu" "*.Mask")
+    (uuid "37ff1a71-0826-4ae5-bb31-3e7f63c03022")
+  )
+
+  (pad "6" thru_hole circle
+    (at 6.35 10.16)
+    (size 1.7 1.7)
+    (drill 1)
+    (layers "*.Cu" "*.Mask")
+    (uuid "bfd84193-cabd-4df3-a4ce-4a71d0d617b4")
+  )
+
+  (pad "7" thru_hole circle
+    (at -6.35 -10.16)
+    (size 1.7 1.7)
+    (drill 1)
+    (layers "*.Cu" "*.Mask")
+    (uuid "041ac49d-5f85-4f32-9dcd-960a3cc39e34")
+  )
+
+  (pad "8" thru_hole circle
+    (at -3.81 -10.16)
+    (size 1.7 1.7)
+    (drill 1)
+    (layers "*.Cu" "*.Mask")
+    (uuid "41198882-0598-4690-9b67-21832b169a90")
+  )
+
+  (pad "9" thru_hole circle
+    (at -1.27 -10.16)
+    (size 1.7 1.7)
+    (drill 1)
+    (layers "*.Cu" "*.Mask")
+    (uuid "9089b6aa-2354-491d-89a1-8142be14aa4c")
+  )
+
+  (pad "10" thru_hole circle
+    (at 1.27 -10.16)
+    (size 1.7 1.7)
+    (drill 1)
+    (layers "*.Cu" "*.Mask")
+    (uuid "2171b82b-94a8-426a-b834-ba1053d82079")
+  )
+
+  (pad "11" thru_hole circle
+    (at 3.81 -10.16)
+    (size 1.7 1.7)
+    (drill 1)
+    (layers "*.Cu" "*.Mask")
+    (uuid "ad1b2177-d553-4fa3-9fac-af6f74ad2523")
+  )
+
+  (pad "12" thru_hole circle
+    (at 6.35 -10.16)
+    (size 1.7 1.7)
+    (drill 1)
+    (layers "*.Cu" "*.Mask")
+    (uuid "4970c0eb-a1fb-4f1d-9f09-b10ec721f8b8")
+  )
+
+)

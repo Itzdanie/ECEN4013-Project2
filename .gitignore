@@ -1,0 +1,20 @@
+# KiCad
+*.bak
+*.kicad_prl
+*-backups/
+fp-info-cache
+_autosave-*
+*.lck
+*_drc_violations.json
+*-erc.rpt
+*-drc.rpt
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# OS
+Thumbs.db
+desktop.ini
+.DS_Store
